@@ -1,9 +1,15 @@
 [
   {
     "id": 1,
-    "name": "SCULPTED DRESS",
-    "price": 420,
-    "photos": []
+    "name": "კაბა",
+    "price": 600,
+    "photos": [
+      "images/product-01/DSCF5222.jpg",
+      "images/product-01/DSCF5277.webp",
+      "images/product-01/DSCF5192.webp",
+      "images/product-01/image00002.webp",
+      "images/product-01/image00001.webp"
+    ]
   },
   {
     "id": 2,
