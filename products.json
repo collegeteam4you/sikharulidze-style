@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "SCULPTED DRESS",
+    "price": 420,
+    "photos": []
+  },
+  {
+    "id": 2,
+    "name": "SIGNATURE JACKET",
+    "price": 590,
+    "photos": []
+  },
+  {
+    "id": 3,
+    "name": "COLUMN SKIRT",
+    "price": 310,
+    "photos": []
+  },
+  {
+    "id": 4,
+    "name": "MONO TOP",
+    "price": 240,
+    "photos": []
+  },
+  {
+    "id": 5,
+    "name": "TAILORED TROUSERS",
+    "price": 360,
+    "photos": []
+  },
+  {
+    "id": 6,
+    "name": "EVENING DRESS",
+    "price": 680,
+    "photos": []
+  },
+  {
+    "id": 7,
+    "name": "NEW PIECE",
+    "price": null,
+    "photos": []
+  }
+]
