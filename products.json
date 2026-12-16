@@ -13,9 +13,16 @@
   },
   {
     "id": 2,
-    "name": "SIGNATURE JACKET",
-    "price": 590,
-    "photos": []
+    "name": "კაბა",
+    "price": 700,
+    "photos": [
+      "images/product-02/photo-01.webp",
+      "images/product-02/photo-02.webp",
+      "images/product-02/photo-03.webp",
+      "images/product-02/photo-04.jpg",
+      "images/product-02/photo-05.jpg",
+      "images/product-02/photo-06.webp"
+    ]
   },
   {
     "id": 3,
